@@ -5,7 +5,6 @@ import HeroSection from "@/components/homepage/HeroSection"
 
 import BenefitsStrip from "@/components/homepage/BenefitsStrip"
 import FeaturedProducts from "@/components/homepage/FeaturedProducts"
-import MonthlySpecialSection from "@/components/homepage/MonthlySpecialSection"
 import ForYouCard from "@/components/homepage/ForYouCard"
 import ReviewsSection from "@/components/homepage/ReviewsSection"
 import QualitySection from "@/components/homepage/QualitySection"
@@ -21,7 +20,6 @@ export default function EmiliaPage() {
       <HeroSection />
       <BenefitsStrip />
       <FeaturedProducts />
-      <MonthlySpecialSection />
       <ForYouCard />
       <QualitySection />
       <ProductExperienceSection />

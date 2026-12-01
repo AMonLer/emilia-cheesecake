@@ -1,16 +1,15 @@
 export const products: { [key: string]: any } = {
     "hippo": {
         name: "NOISETTE",
-        limited: true,
         prices: {
             "8-10": 45.90,  // CHF for 8-10 people
             "2-3": 17.90    // CHF for 2-3 people
         },
-        description: "Cremige Haselnuss-Kakao-Creme auf unserem seidigen Käsekuchen. Limitierte Edition — nur solange der Vorrat reicht.",
+        description: "Cremige Haselnuss-Kakao-Creme auf unserem seidigen Käsekuchen.",
         images: ["/hippo1.png", "/hippo2.png"],
         includes: [
             "Haselnuss-Käsekuchen",
-            "Limitierte Edition — solange der Vorrat reicht"
+            "Handgefertigt nach traditionellem Rezept"
         ],
         ingredients: "Frischkäse (<strong>Milch</strong>), Mascarpone (<strong>Milch</strong>), Zucker, Rahm (<strong>Milch</strong>), Haselnuss-Kakao-Creme (<strong>Schalenfrüchte</strong>, <strong>Milch</strong>, <strong>Soja</strong>), <strong>Eier</strong>, Butterkekse (<strong>Gluten</strong>, <strong>Milch</strong>), Weizenmehl (<strong>Gluten</strong>), Butter (<strong>Milch</strong>), Kakao, Salz.",
         frequentlyBought: [

@@ -60,17 +60,6 @@ export default function BestellenPage() {
     tag?: { label: string; subLabel?: string }
   }> = [
     {
-      id: "hippo",
-      name: "NOISETTE",
-      slug: "hippo",
-      image1: "/hippo1.png",
-      image2: "/hippo2.png",
-      priceSmall: 17.90,
-      priceLarge: 45.90,
-      description: p.hippo,
-      tag: { label: p.monthlySpecial, subLabel: p.limited }
-    },
-    {
       id: "clasica",
       name: "CLASSIC",
       slug: "original",
@@ -119,6 +108,16 @@ export default function BestellenPage() {
       priceSmall: 17.40,
       priceLarge: 45.90,
       description: p.dulceDeLeche
+    },
+    {
+      id: "hippo",
+      name: "NOISETTE",
+      slug: "hippo",
+      image1: "/hippo1.png",
+      image2: "/hippo2.png",
+      priceSmall: 17.90,
+      priceLarge: 45.90,
+      description: p.hippo
     }
   ]
 
