@@ -16,6 +16,7 @@ import EarliestDelivery from '@/components/EarliestDelivery'
 import CartSizeToggle from '@/components/cart/CartSizeToggle'
 import QuantityStepper from '@/components/cart/QuantityStepper'
 import { isSizeAvailable } from '@/lib/availability'
+import { XmasLights, XmasLogoStar } from '@/components/seasonal/XmasDeko'
 
 export default function Navbar({ minimal = false }: { minimal?: boolean }) {
   const router = useRouter()
@@ -117,6 +118,7 @@ export default function Navbar({ minimal = false }: { minimal?: boolean }) {
         onClose={() => setIsContactModalOpen(false)}
       />
       <nav className="sticky top-0 bg-[#651A1A] border-b border-[#8B3A3A] z-30 transition-all duration-300">
+        <XmasLights />
         <div className="container mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between h-20">
             {/* Left Side - Order & About */}
@@ -156,7 +158,8 @@ export default function Navbar({ minimal = false }: { minimal?: boolean }) {
             </div>
 
             {/* Logo - Centered */}
-            <Link href="/" className="flex-shrink-0">
+            <Link href="/" className="relative flex-shrink-0">
+              <XmasLogoStar />
               <Image
                 src="/Emilia (6).png"
                 alt="Emilia"

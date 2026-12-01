@@ -7,6 +7,7 @@ import Image from "next/image"
 import PriceDisplay from "@/components/PriceDisplay"
 import { ShoppingCart, X, Check, ChevronLeft, ChevronRight } from "lucide-react"
 import { MonthlySpecialBadge, MonthlySpecialSash } from "@/components/MonthlySpecialBadge"
+import { XmasBow } from "@/components/seasonal/XmasDeko"
 import { useCart } from "@/contexts/CartContext"
 import { useLanguage } from "@/contexts/LanguageContext"
 import { useScrollLock } from "@/lib/useScrollLock"
@@ -143,6 +144,7 @@ export default function ProductCard({ href, image1, image2, name, description, p
             <Link href={href} className={`bg-[#F5E6D3] rounded-2xl overflow-hidden group cursor-pointer flex-col ${compact ? 'hidden md:flex' : 'flex'} ${tag ? 'ring-2 ring-[#D4AF85] shadow-[0_14px_30px_-18px_rgba(101,26,26,0.75)]' : ''} ${className}`}>
                 <div className="relative h-48 md:h-80">
                     {tag && <MonthlySpecialSash label={tag.label} subLabel={tag.subLabel} />}
+                    {!tag && <XmasBow />}
 
                     {/* Desktop hover effect */}
                     <div className="relative w-full h-full hidden md:block">

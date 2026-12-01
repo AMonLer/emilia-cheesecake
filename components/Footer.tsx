@@ -6,6 +6,7 @@ import ContactModal from "./ContactModal"
 import { useLanguage } from "@/contexts/LanguageContext"
 import { VisaIcon, MastercardIcon, ApplePayIcon, TwintIcon } from "@/components/icons/PaymentIcons"
 import { OPEN_CONSENT_EVENT } from "@/lib/tracking"
+import { XmasTrees } from "@/components/seasonal/XmasDeko"
 
 export default function Footer() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false)
@@ -19,6 +20,7 @@ export default function Footer() {
         onClose={() => setIsContactModalOpen(false)}
       />
       <footer className="bg-[#3E0F0F] text-white py-20">
+        <XmasTrees />
         <div className="container mx-auto px-4 max-w-6xl">
           {/* Logo y descripción */}
           <div className="text-center mb-16">
