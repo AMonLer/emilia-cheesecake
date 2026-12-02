@@ -1,4 +1,39 @@
 export const products: { [key: string]: any } = {
+    "ovomaltine": {
+        name: "OVOMALTINE",
+        limited: true,
+        prices: {
+            "8-10": 44.90,  // CHF for 8-10 people (same as Lotus)
+            "2-3": 16.90    // CHF for 2-3 people
+        },
+        description: "Cremiger Käsekuchen mit Ovomaltine Crunchy Cream, obendrauf mit knusprigen Ovo-Stückchen. Limitierte Edition — nur für kurze Zeit.",
+        images: ["/ovomaltine1.png", "/ovomaltine2.png"],
+        includes: [
+            "Ovomaltine-Käsekuchen mit Crunchy Cream",
+            "Limitierte Edition — nur für kurze Zeit"
+        ],
+        ingredients: "Frischkäse (<strong>Milch</strong>), Mascarpone (<strong>Milch</strong>), Zucker, Rahm (<strong>Milch</strong>), Ovomaltine Crunchy Cream (Malzextrakt aus <strong>Gerste</strong>, <strong>Milch</strong>, Molke (<strong>Milch</strong>); kann Spuren von <strong>Schalenfrüchten</strong> enthalten), <strong>Eier</strong>, Butterkekse (<strong>Gluten</strong>, <strong>Milch</strong>), Weizenmehl (<strong>Gluten</strong>), Butter (<strong>Milch</strong>), Salz.",
+        frequentlyBought: [
+            {
+                id: 1,
+                name: "SCHOGGI",
+                price: 44.90,
+                image: "/chocolate1.png"
+            },
+            {
+                id: 2,
+                name: "LOTUS",
+                price: 44.90,
+                image: "/lotus1.png"
+            },
+            {
+                id: 3,
+                name: "PISTACHIO",
+                price: 49.90,
+                image: "/pistacho1.png"
+            }
+        ]
+    },
     "hippo": {
         name: "NOISETTE",
         prices: {

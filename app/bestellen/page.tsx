@@ -60,6 +60,17 @@ export default function BestellenPage() {
     tag?: { label: string; subLabel?: string }
   }> = [
     {
+      id: "ovomaltine",
+      name: "OVOMALTINE",
+      slug: "ovomaltine",
+      image1: "/ovomaltine1.png",
+      image2: "/ovomaltine2.png",
+      priceSmall: 16.90,
+      priceLarge: 44.90,
+      description: p.ovomaltine,
+      tag: { label: p.monthlySpecial, subLabel: p.limited }
+    },
+    {
       id: "clasica",
       name: "CLASSIC",
       slug: "original",

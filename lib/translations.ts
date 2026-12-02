@@ -81,6 +81,7 @@ export type Translations = {
     schoggi: string
     dulceDeLeche: string
     hippo: string
+    ovomaltine: string
     limited: string
     monthlySpecial: string
   }
@@ -197,6 +198,7 @@ export type Translations = {
     original: string
     cafe: string
     hippo: string
+    ovomaltine: string
   }
   relatedProducts: {
     title: string
@@ -341,11 +343,11 @@ export const translations: Record<Locale, Translations> = {
       giftText: 'Mit Video-, Foto- oder Textbotschaft, inklusive.',
     },
     monthly: {
-      eyebrow: 'Torte des Monats',
+      eyebrow: 'Neu',
       label: 'Limitierte Edition',
-      text: 'Cremige Haselnuss-Kakao-Creme auf unserem seidigen Käsekuchen.',
-      note: 'Nur für kurze Zeit, solange der Vorrat reicht.',
-      cta: 'Noisette bestellen',
+      text: 'Unser cremiger Käsekuchen mit Ovomaltine Crunchy Cream, obendrauf mit knusprigen Ovo-Stückchen.',
+      note: 'Nur für kurze Zeit.',
+      cta: 'Ovomaltine bestellen',
     },
     business: {
       eyebrow: 'Für Firmen',
@@ -393,15 +395,16 @@ export const translations: Record<Locale, Translations> = {
     marquee: '10% RABATT AB 100 CHF • GRATIS VERSAND',
     products: {
       heading: 'UNSERE',
-      subtitle: 'Sechs Sorten, alle frisch auf Bestellung gebacken.',
+      subtitle: 'Sieben Sorten, alle frisch auf Bestellung gebacken.',
       pistachio: 'Mit reiner Pistazienpaste aus Sizilien. Kein Farbstoff, kein künstliches Aroma.',
       classic: 'Unser klassisches Originalrezept, cremig und zart. Der authentische traditionelle Geschmack...',
       lotus: 'Käsekuchen mit Lotus Biscoff Keksen, unwiderstehlicher gewürzter Karamellgeschmack...',
       schoggi: 'Intensiver Käsekuchen mit Schweizer Schokolade, für echte Kakaoliebhaber...',
       dulceDeLeche: 'Verführerischer Käsekuchen mit cremigem Dulce de Leche und zartem Karamell...',
       hippo: 'Cremige Haselnuss-Kakao-Creme auf unserem seidigen Käsekuchen...',
+      ovomaltine: 'Mit Ovomaltine Crunchy Cream und knusprigen Ovo-Stückchen. Nur für kurze Zeit...',
       limited: 'Limitierte Edition',
-      monthlySpecial: 'Torte des Monats',
+      monthlySpecial: 'Neu',
     },
     quality: {
       title1: 'DEIN',
@@ -516,6 +519,7 @@ export const translations: Record<Locale, Translations> = {
       original: 'Das Rezept, mit dem alles begann. Cremig, seidig und im baskischen Stil gebacken. Pure Emilia-Essenz: einfach, perfekt, unvergesslich.',
       cafe: 'Cremiges Dulce de Leche mit zartem Karamell und einer verführerischen Süße. Eine lateinamerikanische Köstlichkeit, die jeden Bissen zu einem unvergesslichen Erlebnis macht.',
       hippo: 'Cremige Haselnuss-Kakao-Creme auf unserem seidigen Käsekuchen.',
+      ovomaltine: 'Cremiger Käsekuchen mit Ovomaltine Crunchy Cream, obendrauf mit knusprigen Ovo-Stückchen. Limitierte Edition — nur für kurze Zeit.',
     },
     relatedProducts: {
       title: 'PASST PERFEKT DAZU',
@@ -658,11 +662,11 @@ export const translations: Record<Locale, Translations> = {
       giftText: 'With a video, photo or text message, included.',
     },
     monthly: {
-      eyebrow: 'Cake of the month',
+      eyebrow: 'New',
       label: 'Limited edition',
-      text: 'Creamy hazelnut-cocoa cream on our silky cheesecake.',
-      note: 'Only for a short time, while stocks last.',
-      cta: 'Order Noisette',
+      text: 'Our creamy cheesecake with Ovomaltine Crunchy Cream, topped with crunchy Ovo pieces.',
+      note: 'Only for a short time.',
+      cta: 'Order Ovomaltine',
     },
     business: {
       eyebrow: 'For companies',
@@ -710,15 +714,16 @@ export const translations: Record<Locale, Translations> = {
     marquee: '10% DISCOUNT FROM CHF 100 • FREE DELIVERY',
     products: {
       heading: 'OUR',
-      subtitle: 'Six varieties, all freshly baked to order.',
+      subtitle: 'Seven varieties, all freshly baked to order.',
       pistachio: 'Made with pure Sicilian pistachio paste. No colouring, no artificial flavouring.',
       classic: 'Our classic original recipe, creamy and delicate. The authentic traditional taste...',
       lotus: 'Cheesecake with Lotus Biscoff cookies, irresistible spiced caramel flavour...',
       schoggi: 'Intense cheesecake with Swiss chocolate, for true cocoa lovers...',
       dulceDeLeche: 'Indulgent cheesecake with creamy Dulce de Leche and delicate caramel...',
       hippo: 'Creamy hazelnut-cocoa cream on our silky cheesecake...',
+      ovomaltine: 'With Ovomaltine Crunchy Cream and crunchy Ovo pieces. Only for a short time...',
       limited: 'Limited Edition',
-      monthlySpecial: 'Cake of the Month',
+      monthlySpecial: 'New',
     },
     quality: {
       title1: 'YOUR',
@@ -833,6 +838,7 @@ export const translations: Record<Locale, Translations> = {
       original: 'The recipe that started it all. Creamy, silky and baked in the Basque style. Pure Emilia essence: simple, perfect, unforgettable.',
       cafe: 'Creamy Dulce de Leche with delicate caramel and an irresistible sweetness. A Latin American delight that makes every bite an unforgettable experience.',
       hippo: 'Creamy hazelnut-cocoa cream on our silky Basque-style cheesecake.',
+      ovomaltine: 'Creamy cheesecake with Ovomaltine Crunchy Cream, topped with crunchy Ovo pieces. Limited edition — only for a short time.',
     },
     relatedProducts: {
       title: 'PAIRS PERFECTLY WITH',

@@ -28,6 +28,18 @@ export default function FeaturedProducts() {
                 <Reveal amount={0} delay={100} className="md:hidden grid grid-cols-2 gap-2">
                     <ProductCard
                         className="w-full"
+                        href="/product/ovomaltine"
+                        slug="ovomaltine"
+                        image1="/ovomaltine1.png"
+                        image2="/ovomaltine2.png"
+                        name="OVOMALTINE"
+                        priceSmall={16.90}
+                        priceLarge={44.90}
+                        description=""
+                        tag={{ label: p.monthlySpecial, subLabel: p.limited }}
+                    />
+                    <ProductCard
+                        className="w-full"
                         href="/product/original"
                         slug="original"
                         image1="/original1.png"
@@ -97,6 +109,17 @@ export default function FeaturedProducts() {
                 {/* Desktop: Horizontal scroll */}
                 <Reveal delay={100} className="hidden md:block overflow-x-auto pb-4 -mx-4 px-4 custom-scrollbar">
                     <div className="flex gap-4 min-w-min">
+                        <ProductCard
+                            className="w-80 flex-shrink-0"
+                            href="/product/ovomaltine"
+                            image1="/ovomaltine1.png"
+                            image2="/ovomaltine2.png"
+                            name="OVOMALTINE"
+                            priceSmall={16.90}
+                            priceLarge={44.90}
+                            description={p.ovomaltine}
+                            tag={{ label: p.monthlySpecial, subLabel: p.limited }}
+                        />
                         <ProductCard
                             className="w-80 flex-shrink-0"
                             href="/product/original"

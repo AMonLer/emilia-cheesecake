@@ -12,7 +12,7 @@ import { isSizeAvailable } from "@/lib/availability"
 // The cake of the month gets a block of its own, the way Mr. CHEESECAKE gives
 // its seasonal flavour its own photo and a "limited" label. The photo's
 // burgundy backdrop runs into the panel so the two read as one picture.
-const SLUG = "hippo"
+const SLUG = "ovomaltine"
 
 export default function MonthlySpecialSection() {
     const { t } = useLanguage()
@@ -32,7 +32,7 @@ export default function MonthlySpecialSection() {
                         tall band of empty burgundy above and below it. */}
                     <div className="relative aspect-[4/3] md:aspect-auto md:min-h-[440px]">
                         <Image
-                            src="/hippo2.png"
+                            src="/ovomaltine2.png"
                             alt={`${product.name} Cheesecake`}
                             fill
                             sizes="(max-width: 768px) 100vw, 50vw"
@@ -42,7 +42,7 @@ export default function MonthlySpecialSection() {
                     <div className="flex flex-col justify-center px-6 pb-8 pt-2 text-[#F5E6D3] md:p-12">
                         <MonthlySpecialBadge label={m.eyebrow} />
                         <h2 id="monthly-heading" className="mt-5 font-serif text-5xl italic leading-none md:text-7xl">
-                            Noisette
+                            Ovomaltine
                         </h2>
                         <p className="mt-2 font-serif text-lg italic text-[#E8C98E]">{m.label}</p>
                         <p className="mt-5 max-w-sm text-base leading-relaxed text-[#F5E6D3]/85">{m.text}</p>
